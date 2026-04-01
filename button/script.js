@@ -1,6 +1,6 @@
 const buttonClick = document.getElementById('btnClick')
 const bodySection = document.body /*document.querySelector('.body');*/
-const backgroundColor = getRandomColor();
+const backgroundColor = getRandomColor;
     
 function getRandomColor() {
   const colors = [
